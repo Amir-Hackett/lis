@@ -1,5 +1,5 @@
-from bisect import*
 from glob import*
+from bisect import*
 f,=glob('/input/*')
 for s in[*open(f)][2::2]:
  a=[]
